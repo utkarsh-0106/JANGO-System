@@ -821,8 +821,6 @@ tests. This README is not a substitute for a security audit.
 
 -   Scanned/image-only PDFs require OCR; OCR is not included in the
     documented ingestion workflow.
--   Legacy binary Word `.doc` and PowerPoint `.ppt` formats are not
-    supported.
 -   Macro-enabled Office files are not supported.
 -   Spreadsheet files are indexed as textual content; formula
     recalculation and exact spreadsheet computation are not provided.
