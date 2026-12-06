@@ -1,4 +1,4 @@
-# JANGO 2.0 --- Enterprise Document Intelligence Platform
+# JANGO --- Enterprise Document Intelligence Platform
 
 **JANGO** is an AI-powered document intelligence platform that enables
 users to upload, organize, search, and interact with their documents
@@ -863,7 +863,7 @@ Additional project documentation:
 
 ------------------------------------------------------------------------
 
-**JANGO 2.0 --- Enterprise Document Intelligence Platform**
+**JANGO --- Enterprise Document Intelligence Platform**
 
 *Hybrid Retrieval. Context-Aware Answers. Reliable Document
 Intelligence.*
