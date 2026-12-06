@@ -13,6 +13,7 @@ retrieval, AI provider configuration, Telegram integration, and
 personalized workspace settings.
 
 **Repository:** https://github.com/utkarsh-0106/JANGO-System
+**Live Demo:** https://jango-system.vercel.app/
 
 ------------------------------------------------------------------------
 
@@ -860,6 +861,7 @@ Additional project documentation:
 -   GitHub: https://github.com/utkarsh-0106
 -   Repository: https://github.com/utkarsh-0106/JANGO-System
 -   Portfolio: https://portfolio-dqyw-opal.vercel.app
+-   Live Demo: https://jango-system.vercel.app/
 
 ------------------------------------------------------------------------
 
