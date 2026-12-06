@@ -1,36 +1,45 @@
-JANGO --- Enterprise Document Intelligence Platform
-JANGO is an AI-powered document intelligence platform that enables
+# JANGO 2.0 --- Enterprise Document Intelligence Platform
+
+**JANGO** is an AI-powered document intelligence platform that enables
 users to upload, organize, search, and interact with their documents
 through natural-language conversations.
 
-Built with React, FastAPI, SQLAlchemy, ChromaDB, and configurable AI
-providers, JANGO combines semantic and lexical retrieval to deliver
+Built with **React, FastAPI, SQLAlchemy, ChromaDB, and configurable AI
+providers**, JANGO combines semantic and lexical retrieval to deliver
 context-aware answers grounded in uploaded documents.
 
 The platform also includes document lifecycle management, user-scoped
 retrieval, AI provider configuration, Telegram integration, and
 personalized workspace settings.
 
-Repository: https://github.com/utkarsh-0106/JANGO-System
-Table of Contents
-- Overview
-- What's New in JANGO 2.0
-- Features
-- Architecture
-- Core Workflows
-- Technology Stack
-- Project Structure
-- Local Development
-- Environment Configuration
-- Telegram Integration
-- Testing
-- Deployment
-- Security and Production
-  Considerations
-- Known Limitations
-- Documentation
-- Author
-Overview
+**Repository:** https://github.com/utkarsh-0106/JANGO-System
+
+------------------------------------------------------------------------
+
+## Table of Contents
+
+-   [Overview](#overview)
+-   [What's New in JANGO 2.0](#whats-new-in-jango-20)
+-   [Features](#features)
+-   [Architecture](#architecture)
+-   [Core Workflows](#core-workflows)
+-   [Technology Stack](#technology-stack)
+-   [Project Structure](#project-structure)
+-   [Local Development](#local-development)
+-   [Environment Configuration](#environment-configuration)
+-   [Telegram Integration](#telegram-integration)
+-   [Testing](#testing)
+-   [Deployment](#deployment)
+-   [Security and Production
+    Considerations](#security-and-production-considerations)
+-   [Known Limitations](#known-limitations)
+-   [Documentation](#documentation)
+-   [Author](#author)
+
+------------------------------------------------------------------------
+
+## Overview
+
 JANGO provides an end-to-end document intelligence workflow.
 
 Authenticated users can upload supported documents, extract and index
@@ -41,11 +50,13 @@ generates embeddings, and indexes the resulting representations. At
 query time, JANGO retrieves relevant information and uses a configured
 language model to generate context-aware answers.
 
-JANGO 2.0 introduces Hybrid Retrieval-Augmented Generation (Hybrid
-RAG), combining:
-- Semantic retrieval through ChromaDB.
-- Lexical retrieval through SQLite FTS5 and BM25.
-- Reciprocal Rank Fusion (RRF) to combine retrieval results.
+JANGO 2.0 introduces **Hybrid Retrieval-Augmented Generation (Hybrid
+RAG)**, combining:
+
+-   Semantic retrieval through ChromaDB.
+-   Lexical retrieval through SQLite FTS5 and BM25.
+-   Reciprocal Rank Fusion (RRF) to combine retrieval results.
+
 This approach allows the system to retrieve information using both
 semantic similarity and keyword relevance.
 
@@ -55,26 +66,38 @@ vector embeddings and associated retrieval metadata.
 
 JANGO also supports Telegram integration, allowing linked users to
 interact with their documents through a Telegram bot.
-What's New in JANGO 2.0
+
+------------------------------------------------------------------------
+
+## What's New in JANGO 2.0
+
 JANGO 2.0 focuses on improving retrieval quality, reliability, and
 document processing.
-1. Hybrid RAG Retrieval
+
+### 1. Hybrid RAG Retrieval
+
 The retrieval pipeline now combines two complementary search strategies.
 
-Semantic retrieval
-- Uses embeddings to identify conceptually relevant document passages.
-- Retrieves contextually similar content through ChromaDB.
-- Helps identify relevant information even when the query uses
-  different wording.
-Lexical retrieval
-- Uses SQLite FTS5 for full-text indexing.
-- Uses BM25-based ranking to identify keyword-relevant passages.
-- Improves retrieval for exact terms, technical terminology, and
-  specific identifiers.
-Reciprocal Rank Fusion
+**Semantic retrieval**
+
+-   Uses embeddings to identify conceptually relevant document passages.
+-   Retrieves contextually similar content through ChromaDB.
+-   Helps identify relevant information even when the query uses
+    different wording.
+
+**Lexical retrieval**
+
+-   Uses SQLite FTS5 for full-text indexing.
+-   Uses BM25-based ranking to identify keyword-relevant passages.
+-   Improves retrieval for exact terms, technical terminology, and
+    specific identifiers.
+
+**Reciprocal Rank Fusion**
 
 The semantic and lexical result rankings are combined using Reciprocal
 Rank Fusion.
+
+\[ RRF(d)=`\sum`{=tex}\_{r
 `\in `{=tex}R}`\frac{1}{k+\operatorname{rank}_r(d)}`{=tex} \]
 
 Where:
@@ -840,7 +863,7 @@ Additional project documentation:
 
 ------------------------------------------------------------------------
 
-**JANGO --- Enterprise Document Intelligence Platform**
+**JANGO 2.0 --- Enterprise Document Intelligence Platform**
 
 *Hybrid Retrieval. Context-Aware Answers. Reliable Document
 Intelligence.*
